@@ -16,7 +16,7 @@ Nightly versions of Xournal++ offer the latest features, but they are experiment
 
 ### Preventing Data Loss
 
-To prevent data loss during crashes, enable the **Autosave** option in the Preferences under the *Load/Save* tab. This will save your work at regular intervals. Autosave files are stored in the same folder as your document (if saved) or in the `~/.cache/xournalpp/autosaves` directory (Linux) or `C:\Users\<YourUsername>\AppData\Local\Microsoft\Windows\INetCache\xournalpp\autosaves` (Windows).
+To prevent data loss during crashes, enable the **Autosave** option in the Preferences under the *Load/Save* tab (`Edit` > `Preference` > `Load/Save` > `Autosave`). This will save your work at regular intervals. Autosave files are stored in the same folder as your document (if saved) or in the `~/.cache/xournalpp/autosaves` directory (Linux) or `C:\Users\<YourUsername>\AppData\Local\Microsoft\Windows\INetCache\xournalpp\autosaves` (Windows).
 
 ### Restoring Autosaved Files
 
@@ -24,7 +24,8 @@ If Xournal++ crashes, you can recover your work from autosave files. Simply loca
 
 ### Important Note
 
-If the app crashes, do not reopen it immediately. First, locate the autosaved file and secure a copy. Open the copy to test recovery before using the original app data.
+If the app crashes, do not reopen it immediately. First, locate the autosaved file and secure a copy. Then open a copy to recover your data. After recovery, save it immediately and continue using the app.
 
 
-Work in progress ... 
+## Work in progress ...  
+* ### This `wiki` is under development process, new topics coming soon!
