@@ -1,31 +1,58 @@
-# Welcome to the Xournalapp-User-Guide-in-Simple-Words Wiki!
+# **Welcome to the Xournal++ User Guide in Simple Words!**
 
-## Introduction
-* As you are here, it can be assumed that you know what Xournal++ is. In short, it is a hand-written note-taking and PDF annotation app with text input, image input, LaTeX formula entry, as well as a number of other useful features.
+## **Introduction**  
+Welcome! You likely already know that Xournal++ is a powerful handwritten note-taking and PDF annotation application. It supports:  
+- Handwritten input  
+- Text and image insertion  
+- LaTeX formula integration  
+- A variety of other useful features  
 
-## Installation:
-* Download Xournal++ from the [Official Website](https://xournalpp.github.io/installation/). Choose your operating system (OS), then select either the `Stable` version or the `Nightly` version.  
-  - The `Stable` version, as the name suggests, is reliable and less likely to crash.  
-  - The `Nightly` version includes the latest features but may be less stable. However, once you try the `Nightly` version, you might not want to return to the `Stable` version because of its exciting features! It also supports installation for a single user or all users.  
+---
 
-* **Tips:** Some `Nightly` versions are quite stable and can be considered for regular use. Periodically download and test the `Nightly` version to find one that works best for your OS. Be sure to keep a backup of the most stable `Nightly` version you find, so you can reinstall it if a newer version does not meet your expectations regarding stability.
+## **Installation**  
+1. **Download Xournal++**  
+   Visit the [Official Website](https://xournalpp.github.io/installation/) and choose your operating system (OS).  
 
-## First, Prioritize Your Data
+2. **Choose a Version**:  
+   - **Stable Version**: Reliable and less prone to crashes.  
+   - **Nightly Version**: Includes the latest features but may be experimental and less stable.  
+     - *Pro Tip*: Some nightly builds are quite stable and can be used regularly. Test new nightly builds periodically to find a suitable version for your needs.  
 
-Nightly versions of Xournal++ offer the latest features, but they are experimental and may be unstable, which can lead to crashes and data loss. To minimize risks, save your work frequently and keep backups when using nightly builds.
+3. **Backup Recommendation**  
+   Always keep a backup of the most stable nightly version you’ve used. This ensures you can revert to a reliable build if a newer version does not meet your expectations.
 
-### Preventing Data Loss
+---
 
-To prevent data loss during crashes, enable the **Autosave** option in the Preferences under the *Load/Save* tab (`Edit` > `Preference` > `Load/Save` > `Autosave`). This will save your work at regular intervals. Autosave files are stored in the same folder as your document (if saved) or in the `~/.cache/xournalpp/autosaves` directory (Linux) or `C:\Users\<YourUsername>\AppData\Local\Microsoft\Windows\INetCache\xournalpp\autosaves` (Windows).
+## **Prioritize Your Data**  
 
-### Restoring Autosaved Files
-
-If Xournal++ crashes, you can recover your work from autosave files. Simply locate and open the `.autosave.xopp` file. For unsaved documents, find the file in the autosave folder. Adjust the autosave interval in Preferences for more frequent backups.
-
-### Important Note
-
-If the app crashes, do not reopen it immediately. First, locate the autosaved file and secure a copy. Then open a copy to recover your data. After recovery, save it immediately and continue using the app.
+Xournal++ may occasionally crash, especially when using experimental Nightly versions, which may lead to data loss. To minimize risks, follow these steps to keep your work safe:
 
 
-## Work in progress ...  
-* ### This `wiki` is under development process, new topics coming soon!
+### **1. Enable Autosave**  
+Go to **Preferences**:  
+- `Edit` > `Preferences` > `Load/Save` > Enable **Autosave**.  
+
+Autosave will regularly save your work:  
+- Saved Documents: Stored alongside your document.  
+- Unsaved Documents: Stored in the autosave directory:  
+  - **Linux**: `~/.cache/xournalpp/autosaves`  
+  - **Windows**: `C:\Users\<YourUsername>\AppData\Local\Microsoft\Windows\INetCache\xournalpp\autosaves`  
+
+### **2. Adjust Autosave Settings**  
+Customize the autosave interval in Preferences to save more frequently, ensuring minimal data loss during unexpected crashes.  
+
+### **3. Recovering Autosaved Files**  
+- After a crash, locate the `.autosave.xopp` file in the autosave folder.  
+- Open the file, secure your data, and save it manually.  
+
+### **4. Important Tip**  
+If Xournal++ crashes:  
+- **Do not reopen immediately.**  
+- Locate the autosaved file first and create a backup copy. Then, reopen the app and recover your work from the copy.  
+
+---
+
+## **Work in Progress**  
+This guide is a work in progress. Stay tuned for updates and additional topics!  
+
+---
